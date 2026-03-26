@@ -1,0 +1,71 @@
+/build
+# Gradle files
+.gradle/
+build/
+*/build/
+
+# Local configuration
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Keystore files (VERY IMPORTANT)
+*.jks
+*.keystore
+
+# Log files
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Kotlin / Java compiled files
+*.class
+out/
+
+# Generated files
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Google Services (optional - if sensitive)
+google-services.json
+
+# Signing configs
+signingConfigs/
+
+# NDK
+obj/
+
+# Android Studio cache
+.navigation/
+.caches/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Kotlin specific
+.kotlin/
+
+# Gradle wrapper (keep jar, ignore logs)
+gradle-app.setting
+!gradle-wrapper.jar
+
+# Distribution
+*.apk
+*.ap_
+*.aab
+
+# Firebase Crashlytics
+com_crashlytics_export_strings.xml
+
+# Proguard
+proguard/
