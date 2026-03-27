@@ -102,7 +102,45 @@ https://github.com/shobhit-jajoo/music-controller/releases
 4. Floating widget will appear
 5. Drag it anywhere and control your music 🎵
 
----
+--
+
+Installation Guide
+Follow these steps to install and run the app properly:
+1. Download the APK
+Go to the Releases section:
+👉 https://github.com/shobhit-jajoo/music-controller/releases⁠�
+Download the latest .apk file
+2. Install the APK
+Tap on the downloaded APK file
+Click Install
+⚠️ If installation is blocked, follow the next step
+3. Disable Play Protect (Temporary)
+Sometimes Play Protect blocks apps that are not from Play Store:
+Open Play Store
+Tap your profile icon
+Go to Play Protect
+Tap the ⚙️ Settings icon
+Turn OFF:
+Scan apps with Play Protect
+Now try installing the APK again
+4. Enable Required Permissions
+After installing:
+🔹 Allow Restricted Settings
+Go to App Info
+Tap the 3-dot menu (top right)
+Select Allow Restricted Settings
+🔹 Grant Permissions
+Open the app and enable:
+✅ Draw over other apps
+✅ Notification access
+5. Launch the Widget
+Open the app
+The floating widget will appear
+Drag it anywhere and start controlling your music 🎵
+
+⚠️ Notes
+Play Protect can be turned back ON after installation
+All permissions are required for the app to function correctly
 
 ## 🧪 Status
 
